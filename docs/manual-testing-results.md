@@ -1,6 +1,18 @@
-# Manual accessibility testing
+# Manual testing results
 
-Record browser/version, OS, assistive technology/version, tester and date. All initial results are **Not run**. Use NVDA with Firefox or Chrome, and VoiceOver with Safari where available.
+Results for the checks defined in [accessibility-test-plan.md](accessibility-test-plan.md). **No manual check has been run yet**; every result is "Not run". Do not treat this page as evidence of conformance until entries below are completed.
+
+## Test environment (complete before running)
+
+| Field | Value |
+|---|---|
+| Tester | |
+| Date | |
+| OS and version | |
+| Browser and version | |
+| Assistive technology and version | |
+
+## Results
 
 | ID | Steps | Expected result | WCAG target | Result |
 |---|---|---|---|---|
@@ -16,4 +28,6 @@ Record browser/version, OS, assistive technology/version, tester and date. All i
 | M10 | Measure text and UI contrast with a contrast analyser | Normal text 4.5:1, large text 3:1; applicable UI 3:1 | 1.4.3, 1.4.11 | Not run |
 | M11 | Inspect intentional failure page | Missing name, low contrast and mouse-only control reproduced | 1.4.3, 2.1.1, 4.1.2 | Not run |
 
-For each failed check record actual result, user impact, screenshot or recording if appropriate, issue link and retest outcome. Do not enter real personal information.
+## Failure record
+
+For each failed check record: actual result, user impact, screenshot or recording, issue link and retest outcome.

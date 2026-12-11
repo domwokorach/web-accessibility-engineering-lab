@@ -21,8 +21,8 @@ To evaluate my technical accessibility capabilities:
 1. Open the live demonstration website: [domwokorach.github.io/web-accessibility-engineering-lab](https://domwokorach.github.io/web-accessibility-engineering-lab/) (or open `index.html` directly in a browser).
 2. Compare inaccessible and remediated components.
 3. Navigate the website using only a keyboard.
-4. Review the [manual and screen reader test plan](docs/manual-testing.md). Manual results are recorded as "Not run" until I complete them.
-5. Inspect the [sample audit findings](docs/audit.md): three seeded defects found by source inspection, each mapped to a remediation.
+4. Review the [manual and screen reader test plan](docs/accessibility-test-plan.md). Manual results are recorded as "Not run" until I complete them.
+5. Inspect the [sample audit findings](docs/accessibility-audit.md): three seeded defects found by source inspection, each mapped to a remediation.
 6. Review the source code and remediation decisions.
 7. Execute the automated accessibility test suite.
 8. Review GitHub Actions test results ([Actions tab](https://github.com/domwokorach/web-accessibility-engineering-lab/actions)).
@@ -38,6 +38,18 @@ npm run test:a11y
 ```
 
 Playwright launches the local server automatically. To browse manually, run `npm start` and visit http://127.0.0.1:4173. View the report with `npx playwright show-report`.
+
+## Documentation index
+
+- [Hiring manager guide](docs/hiring-manager-guide.md)
+- [Accessibility audit](docs/accessibility-audit.md)
+- [Test plan](docs/accessibility-test-plan.md)
+- [Manual testing results](docs/manual-testing-results.md)
+- [Screen reader testing](docs/screen-reader-testing.md)
+- [Automated testing results](docs/automated-testing-results.md)
+- [WCAG traceability matrix](docs/wcag-traceability-matrix.md)
+- [Remediation log](docs/remediation-log.md)
+- [Known limitations](docs/known-limitations.md)
 
 ## Accessibility Testing Methodology
 
