@@ -18,14 +18,14 @@ This portfolio demonstrates my approach to web accessibility engineering, inclus
 
 To evaluate my technical accessibility capabilities:
 
-1. Open the live demonstration website: _URL to be added after deployment_ (or open `index.html` directly in a browser).
+1. Open the live demonstration website: [domwokorach.github.io/web-accessibility-engineering-lab](https://domwokorach.github.io/web-accessibility-engineering-lab/) (or open `index.html` directly in a browser).
 2. Compare inaccessible and remediated components.
 3. Navigate the website using only a keyboard.
 4. Review the [manual and screen reader test plan](docs/manual-testing.md). Manual results are recorded as "Not run" until I complete them.
 5. Inspect the [sample audit findings](docs/audit.md): three seeded defects found by source inspection, each mapped to a remediation.
 6. Review the source code and remediation decisions.
 7. Execute the automated accessibility test suite.
-8. Review GitHub Actions test results (available once the repository is pushed).
+8. Review GitHub Actions test results ([Actions tab](https://github.com/domwokorach/web-accessibility-engineering-lab/actions)).
 
 ## Run locally
 
