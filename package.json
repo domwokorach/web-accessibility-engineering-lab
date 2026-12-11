@@ -1,0 +1,14 @@
+{
+    "name":"web-accessibility-engineering-lab",
+    "version":"1.0.0",
+    "private":true,
+    "scripts":{
+        "dev": "node server.cjs",
+        "start":"node server.cjs",
+        "test:a11y":"playwright test"
+    },
+    "devDependencies":{
+        "@playwright/test":"^1.51.1",
+        "@axe-core/playwright":"^4.10.2"
+    }
+}
